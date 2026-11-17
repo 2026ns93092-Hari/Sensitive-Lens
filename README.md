@@ -12,7 +12,6 @@ or production system.
 | Part 1A | [Part 1A guide](./Part-1A/README.md) | [Backend](./backend/), [frontend](./frontend/), [harness](./harness/) and [evidence log](./harness/part-1a-harness-log.md) |
 | Part 1B | [Part 1B guide](./Part-1B/README.md) | [Local-model source](./Part-1B/src/), [evaluation harness](./Part-1B/.harness/) and [local-model log](./Part-1B/evidence/local-model/harness-log.md) |
 | Shared governance | [Constitution](./.specify/memory/constitution.md) | [Specifications and plans](./specs/) and [harness rules](./harness/harness-rules.md) |
-| Demo | [Revised recording guide](./demo-video-steps-revised.txt) | Windows PowerShell walkthrough; its absolute paths must be adjusted on another machine. |
 
 Part 1A is not physically contained in the `Part-1A` directory: its guide
 links to the existing shared source, tests, harness and evidence. Part 1B
@@ -59,8 +58,7 @@ npm run dev
 ```
 
 Open `http://127.0.0.1:5173`. See the [Part 1A guide](./Part-1A/README.md)
-and [recording guide](./demo-video-steps-revised.txt) for the specification,
-run and findings workflow.
+for the specification, run and findings workflow.
 
 The real Part 1B CLI additionally requires a local Ollama service,
 `qwen2.5:1.5b`, the reviewed benchmark and a locked Part 1B execution
