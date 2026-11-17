@@ -1,0 +1,3 @@
+source_path	snapshot_path	sha256
+vitest.config.ts	Part-1B\evidence\local-model\initial-source\snapshot-exclusions\vitest.config.ts	931d8d3de8f0af12bdc26e38749e08cad1cf7e73ff66cdff7aed0b974bfd3fcf
+eslint.config.js	Part-1B\evidence\local-model\initial-source\snapshot-exclusions\eslint.config.js	6e8a96a950995dc77a57f5ea22200f6b84034576bfc457b258209b51b210e87c

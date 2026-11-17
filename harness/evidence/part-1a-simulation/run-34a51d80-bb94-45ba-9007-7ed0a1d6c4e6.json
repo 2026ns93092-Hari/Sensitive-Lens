@@ -1,0 +1,18 @@
+{
+  "kind": "run",
+  "trailId": "5a0bce14-a6f4-464a-8406-5f93ce02fb60",
+  "runId": "34a51d80-bb94-45ba-9007-7ed0a1d6c4e6",
+  "originalId": "f0992280-5124-47d4-b009-34a56e0c2606",
+  "checkId": "simulation-lock",
+  "selector": "scripts/harness-evidence-demo.test.ts",
+  "tests": [
+    "simulated specification lock > rejects a draft"
+  ],
+  "definitionHash": "5aac33641cc596a824c9602544049403ee612c40b020ac417463a930868838cd",
+  "startedAt": "2026-11-14T11:41:36.390Z",
+  "completedAt": "2026-11-14T11:41:38.088Z",
+  "outcome": "passed",
+  "exitCode": 0,
+  "diagnostics": [],
+  "simulated": true
+}

@@ -1,0 +1,1 @@
+node --input-type=module -e "import Database from 'better-sqlite3'; const db = new Database('data/sensitive-lens.db'); console.table(db.prepare('SELECT id, name, status FROM execution_specifications ORDER BY created_at DESC').all()); db.close();"

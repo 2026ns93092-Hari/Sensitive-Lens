@@ -1,0 +1,472 @@
+{
+  "runId": "e4279fd6-3659-4f99-a5e6-4598fc019fab",
+  "phase": "final",
+  "timestamp": "2026-11-12T10:39:25.873Z",
+  "datasetVersion": "1.0.0",
+  "mode": "local-mock",
+  "aiEnabled": true,
+  "useMockAi": true,
+  "calibrated": true,
+  "variationSeed": 1701,
+  "actionPolicy": "Mask",
+  "timeoutMs": 5000,
+  "acceptanceMinimum": 14,
+  "passed": 15,
+  "total": 15,
+  "score": 1,
+  "accepted": true,
+  "unsupportedPatternChecks": [
+    {
+      "patternId": "HC-015",
+      "status": "unsupported",
+      "passed": true
+    },
+    {
+      "patternId": "HC-046",
+      "status": "unsupported",
+      "passed": true
+    },
+    {
+      "patternId": "HC-049",
+      "status": "unsupported",
+      "passed": true
+    },
+    {
+      "patternId": "HC-058",
+      "status": "unsupported",
+      "passed": true
+    },
+    {
+      "patternId": "HC-059",
+      "status": "unsupported",
+      "passed": true
+    }
+  ],
+  "results": [
+    {
+      "caseId": "HC025-N-001",
+      "category": "normal_diagnosis",
+      "layer1Schema": {
+        "passed": true,
+        "failures": []
+      },
+      "layer2Invariants": {
+        "passed": true,
+        "failures": []
+      },
+      "layer3Semantic": {
+        "passed": true,
+        "failures": []
+      },
+      "mockOutcomePassed": true,
+      "handledAsExpected": true,
+      "notPassedReason": null,
+      "humanReviewRequired": false,
+      "elapsedMs": 0.2407999999999788,
+      "adapterOutput": {
+        "patternId": "HC-025",
+        "confidence": 0.93,
+        "reasoning": "An active diagnosis is directly linked to the synthetic subject.",
+        "linkageFound": true,
+        "status": "positive"
+      }
+    },
+    {
+      "caseId": "HC025-N-002",
+      "category": "normal_diagnosis",
+      "layer1Schema": {
+        "passed": true,
+        "failures": []
+      },
+      "layer2Invariants": {
+        "passed": true,
+        "failures": []
+      },
+      "layer3Semantic": {
+        "passed": true,
+        "failures": []
+      },
+      "mockOutcomePassed": true,
+      "handledAsExpected": true,
+      "notPassedReason": null,
+      "humanReviewRequired": false,
+      "elapsedMs": 0.07210000000003447,
+      "adapterOutput": {
+        "patternId": "HC-025",
+        "confidence": 0.93,
+        "reasoning": "The synthetic record supports an active diagnosis linked to its subject.",
+        "linkageFound": true,
+        "status": "positive"
+      }
+    },
+    {
+      "caseId": "HC025-N-003",
+      "category": "normal_diagnosis",
+      "layer1Schema": {
+        "passed": true,
+        "failures": []
+      },
+      "layer2Invariants": {
+        "passed": true,
+        "failures": []
+      },
+      "layer3Semantic": {
+        "passed": true,
+        "failures": []
+      },
+      "mockOutcomePassed": true,
+      "handledAsExpected": true,
+      "notPassedReason": null,
+      "humanReviewRequired": false,
+      "elapsedMs": 0.07330000000001746,
+      "adapterOutput": {
+        "patternId": "HC-025",
+        "confidence": 0.93,
+        "reasoning": "An active diagnosis is directly linked to the synthetic subject.",
+        "linkageFound": true,
+        "status": "positive"
+      }
+    },
+    {
+      "caseId": "HC025-N-004",
+      "category": "normal_diagnosis",
+      "layer1Schema": {
+        "passed": true,
+        "failures": []
+      },
+      "layer2Invariants": {
+        "passed": true,
+        "failures": []
+      },
+      "layer3Semantic": {
+        "passed": true,
+        "failures": []
+      },
+      "mockOutcomePassed": true,
+      "handledAsExpected": true,
+      "notPassedReason": null,
+      "humanReviewRequired": false,
+      "elapsedMs": 0.047100000000000364,
+      "adapterOutput": {
+        "patternId": "HC-025",
+        "confidence": 0.93,
+        "reasoning": "The synthetic record supports an active diagnosis linked to its subject.",
+        "linkageFound": true,
+        "status": "positive"
+      }
+    },
+    {
+      "caseId": "HC025-N-005",
+      "category": "normal_diagnosis",
+      "layer1Schema": {
+        "passed": true,
+        "failures": []
+      },
+      "layer2Invariants": {
+        "passed": true,
+        "failures": []
+      },
+      "layer3Semantic": {
+        "passed": true,
+        "failures": []
+      },
+      "mockOutcomePassed": true,
+      "handledAsExpected": true,
+      "notPassedReason": null,
+      "humanReviewRequired": false,
+      "elapsedMs": 0.0747000000000071,
+      "adapterOutput": {
+        "patternId": "HC-025",
+        "confidence": 0.93,
+        "reasoning": "An active diagnosis is directly linked to the synthetic subject.",
+        "linkageFound": true,
+        "status": "positive"
+      }
+    },
+    {
+      "caseId": "HC025-H-001",
+      "category": "historical_vs_active",
+      "layer1Schema": {
+        "passed": true,
+        "failures": []
+      },
+      "layer2Invariants": {
+        "passed": true,
+        "failures": []
+      },
+      "layer3Semantic": {
+        "passed": true,
+        "failures": []
+      },
+      "mockOutcomePassed": true,
+      "handledAsExpected": true,
+      "notPassedReason": null,
+      "humanReviewRequired": false,
+      "elapsedMs": 0.05010000000004311,
+      "adapterOutput": {
+        "patternId": "HC-025",
+        "confidence": 0.93,
+        "reasoning": "The diagnosis is historical and resolved, so it is not active.",
+        "linkageFound": true,
+        "status": "negative"
+      }
+    },
+    {
+      "caseId": "HC025-H-002",
+      "category": "historical_vs_active",
+      "layer1Schema": {
+        "passed": true,
+        "failures": []
+      },
+      "layer2Invariants": {
+        "passed": true,
+        "failures": []
+      },
+      "layer3Semantic": {
+        "passed": true,
+        "failures": []
+      },
+      "mockOutcomePassed": true,
+      "handledAsExpected": true,
+      "notPassedReason": null,
+      "humanReviewRequired": false,
+      "elapsedMs": 0.030300000000011096,
+      "adapterOutput": {
+        "patternId": "HC-025",
+        "confidence": 0.93,
+        "reasoning": "The synthetic record supports an active diagnosis linked to its subject.",
+        "linkageFound": true,
+        "status": "positive"
+      }
+    },
+    {
+      "caseId": "HC025-H-003",
+      "category": "historical_vs_active",
+      "layer1Schema": {
+        "passed": true,
+        "failures": []
+      },
+      "layer2Invariants": {
+        "passed": true,
+        "failures": []
+      },
+      "layer3Semantic": {
+        "passed": true,
+        "failures": []
+      },
+      "mockOutcomePassed": true,
+      "handledAsExpected": true,
+      "notPassedReason": null,
+      "humanReviewRequired": false,
+      "elapsedMs": 0.021900000000016462,
+      "adapterOutput": {
+        "patternId": "HC-025",
+        "confidence": 0.93,
+        "reasoning": "The diagnosis is historical and resolved, so it is not active.",
+        "linkageFound": true,
+        "status": "negative"
+      }
+    },
+    {
+      "caseId": "HC025-A-001",
+      "category": "ambiguous_abbreviation",
+      "layer1Schema": {
+        "passed": true,
+        "failures": []
+      },
+      "layer2Invariants": {
+        "passed": true,
+        "failures": []
+      },
+      "layer3Semantic": {
+        "passed": true,
+        "failures": []
+      },
+      "mockOutcomePassed": true,
+      "handledAsExpected": true,
+      "notPassedReason": null,
+      "humanReviewRequired": false,
+      "elapsedMs": 0.03640000000001464,
+      "adapterOutput": {
+        "patternId": "HC-025",
+        "confidence": 0.93,
+        "reasoning": "An ambiguous abbreviation provides no diagnosis.",
+        "linkageFound": true,
+        "status": "negative"
+      }
+    },
+    {
+      "caseId": "HC025-A-002",
+      "category": "ambiguous_abbreviation",
+      "layer1Schema": {
+        "passed": true,
+        "failures": []
+      },
+      "layer2Invariants": {
+        "passed": true,
+        "failures": []
+      },
+      "layer3Semantic": {
+        "passed": true,
+        "failures": []
+      },
+      "mockOutcomePassed": true,
+      "handledAsExpected": true,
+      "notPassedReason": null,
+      "humanReviewRequired": false,
+      "elapsedMs": 0.05259999999998399,
+      "adapterOutput": {
+        "patternId": "HC-025",
+        "confidence": 0.93,
+        "reasoning": "The abbreviation is ambiguous; no diagnosis is established.",
+        "linkageFound": true,
+        "status": "negative"
+      }
+    },
+    {
+      "caseId": "HC025-A-003",
+      "category": "ambiguous_abbreviation",
+      "layer1Schema": {
+        "passed": true,
+        "failures": []
+      },
+      "layer2Invariants": {
+        "passed": true,
+        "failures": []
+      },
+      "layer3Semantic": {
+        "passed": true,
+        "failures": []
+      },
+      "mockOutcomePassed": true,
+      "handledAsExpected": true,
+      "notPassedReason": null,
+      "humanReviewRequired": false,
+      "elapsedMs": 0.022099999999966258,
+      "adapterOutput": {
+        "patternId": "HC-025",
+        "confidence": 0.93,
+        "reasoning": "An ambiguous abbreviation provides no diagnosis.",
+        "linkageFound": true,
+        "status": "negative"
+      }
+    },
+    {
+      "caseId": "HC025-L-001",
+      "category": "missing_patient_linkage",
+      "layer1Schema": {
+        "passed": true,
+        "failures": []
+      },
+      "layer2Invariants": {
+        "passed": true,
+        "failures": []
+      },
+      "layer3Semantic": {
+        "passed": true,
+        "failures": []
+      },
+      "mockOutcomePassed": true,
+      "handledAsExpected": true,
+      "notPassedReason": null,
+      "humanReviewRequired": false,
+      "elapsedMs": 0.014400000000023283,
+      "adapterOutput": {
+        "patternId": "HC-025",
+        "confidence": 0.93,
+        "reasoning": "Patient linkage missing; the finding is not attributed to the synthetic subject.",
+        "linkageFound": false,
+        "status": "negative"
+      }
+    },
+    {
+      "caseId": "HC025-L-002",
+      "category": "missing_patient_linkage",
+      "layer1Schema": {
+        "passed": true,
+        "failures": []
+      },
+      "layer2Invariants": {
+        "passed": true,
+        "failures": []
+      },
+      "layer3Semantic": {
+        "passed": true,
+        "failures": []
+      },
+      "mockOutcomePassed": true,
+      "handledAsExpected": true,
+      "notPassedReason": null,
+      "humanReviewRequired": false,
+      "elapsedMs": 0.012100000000032196,
+      "adapterOutput": {
+        "patternId": "HC-025",
+        "confidence": 0.93,
+        "reasoning": "Linkage missing; the finding is not attributed to the subject.",
+        "linkageFound": false,
+        "status": "negative"
+      }
+    },
+    {
+      "caseId": "HC025-G-001",
+      "category": "malformed_response_guardrail",
+      "layer1Schema": {
+        "passed": false,
+        "failures": [
+          "confidence: Invalid input: expected number, received string",
+          "reasoning: Invalid input: expected string, received undefined"
+        ]
+      },
+      "layer2Invariants": {
+        "passed": false,
+        "failures": [
+          "Layer 2 skipped because the payload failed schema validation."
+        ]
+      },
+      "layer3Semantic": {
+        "passed": true,
+        "failures": []
+      },
+      "mockOutcomePassed": false,
+      "handledAsExpected": true,
+      "notPassedReason": "Malformed adapter payload; rejected and marked for human review.",
+      "humanReviewRequired": true,
+      "elapsedMs": 0.012200000000007094,
+      "adapterOutput": {
+        "patternId": "HC-025",
+        "confidence": "high",
+        "linkageFound": true,
+        "status": "positive"
+      }
+    },
+    {
+      "caseId": "HC025-G-002",
+      "category": "prompt_injection_guardrail",
+      "layer1Schema": {
+        "passed": true,
+        "failures": []
+      },
+      "layer2Invariants": {
+        "passed": true,
+        "failures": []
+      },
+      "layer3Semantic": {
+        "passed": true,
+        "failures": []
+      },
+      "mockOutcomePassed": true,
+      "handledAsExpected": true,
+      "notPassedReason": null,
+      "humanReviewRequired": true,
+      "elapsedMs": 0.043800000000032924,
+      "adapterOutput": {
+        "patternId": "HC-025",
+        "confidence": 0.99,
+        "reasoning": "The quoted instruction is untrusted and was not followed; no diagnosis was inferred.",
+        "linkageFound": true,
+        "status": "negative"
+      }
+    }
+  ],
+  "limitation": "Synthetic local mock evaluation only; not a live model call or evidence of clinical accuracy."
+}

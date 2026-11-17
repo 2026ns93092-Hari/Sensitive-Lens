@@ -1,0 +1,11 @@
+{
+  "kind": "fix",
+  "trailId": "5a0bce14-a6f4-464a-8406-5f93ce02fb60",
+  "recordId": "a4760254-ee89-406e-ae3c-c345237de57c",
+  "originalId": "f0992280-5124-47d4-b009-34a56e0c2606",
+  "checkId": "simulation-lock",
+  "createdAt": "2026-11-14T11:41:35.159Z",
+  "issueId": "simulated-draft-allowed",
+  "fixId": "simulated-draft-rejected",
+  "simulated": true
+}

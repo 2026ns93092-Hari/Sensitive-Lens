@@ -1,0 +1,758 @@
+{
+    "command":  "npm run sast -- --format json",
+    "exitCode":  1,
+    "timestampUtc":  "2026-11-17T02:41:05.5545392Z",
+    "warningCount":  107,
+    "errorCount":  0,
+    "findings":  [
+                     {
+                         "file":  "backend/src/config/workspace.test.ts",
+                         "line":  5,
+                         "column":  3,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/config/workspace.test.ts",
+                         "line":  12,
+                         "column":  3,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/db/check.mjs",
+                         "line":  51,
+                         "column":  32,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/db/check.mjs",
+                         "line":  97,
+                         "column":  12,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/db/check.mjs",
+                         "line":  101,
+                         "column":  23,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/db/connection.mjs",
+                         "line":  11,
+                         "column":  3,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/db/migrate.mjs",
+                         "line":  21,
+                         "column":  26,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/db/migrate.mjs",
+                         "line":  29,
+                         "column":  17,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/modules/export/export.routes.test.ts",
+                         "line":  51,
+                         "column":  3,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/modules/export/export.routes.test.ts",
+                         "line":  52,
+                         "column":  3,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/modules/export/export.routes.test.ts",
+                         "line":  122,
+                         "column":  7,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/modules/export/export.routes.ts",
+                         "line":  39,
+                         "column":  9,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/modules/export/export.service.test.ts",
+                         "line":  70,
+                         "column":  3,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/modules/export/export.service.test.ts",
+                         "line":  72,
+                         "column":  3,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/modules/export/export.service.test.ts",
+                         "line":  116,
+                         "column":  23,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/modules/export/export.service.test.ts",
+                         "line":  152,
+                         "column":  23,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/modules/export/export.service.ts",
+                         "line":  68,
+                         "column":  14,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/modules/export/jsonl-writer.test.ts",
+                         "line":  27,
+                         "column":  21,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/modules/export/jsonl-writer.test.ts",
+                         "line":  45,
+                         "column":  12,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/modules/export/manifest-reconciler.test.ts",
+                         "line":  40,
+                         "column":  3,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/modules/export/manifest-reconciler.test.ts",
+                         "line":  41,
+                         "column":  3,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/modules/export/manifest-reconciler.test.ts",
+                         "line":  79,
+                         "column":  7,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/modules/export/manifest-reconciler.ts",
+                         "line":  119,
+                         "column":  29,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/modules/findings/review.service.test.ts",
+                         "line":  95,
+                         "column":  19,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/modules/findings/review.service.test.ts",
+                         "line":  113,
+                         "column":  3,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/modules/findings/review.service.test.ts",
+                         "line":  295,
+                         "column":  20,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/modules/findings/review.service.test.ts",
+                         "line":  305,
+                         "column":  42,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/modules/findings/review.service.ts",
+                         "line":  150,
+                         "column":  8,
+                         "severity":  1,
+                         "ruleId":  "security/detect-object-injection"
+                     },
+                     {
+                         "file":  "backend/src/modules/findings/review.service.ts",
+                         "line":  171,
+                         "column":  14,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/modules/findings/review.service.ts",
+                         "line":  261,
+                         "column":  11,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/modules/findings/review.service.ts",
+                         "line":  263,
+                         "column":  11,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/modules/findings/review.service.ts",
+                         "line":  266,
+                         "column":  13,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/modules/findings/review.service.ts",
+                         "line":  283,
+                         "column":  11,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/modules/generation/record-stream.ts",
+                         "line":  15,
+                         "column":  9,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/modules/generation/record-stream.ts",
+                         "line":  27,
+                         "column":  44,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/modules/generation/record-stream.ts",
+                         "line":  28,
+                         "column":  11,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/modules/generation/seeded-template-generator.ts",
+                         "line":  53,
+                         "column":  22,
+                         "severity":  1,
+                         "ruleId":  "security/detect-object-injection"
+                     },
+                     {
+                         "file":  "backend/src/modules/generation/seeded-template-generator.ts",
+                         "line":  53,
+                         "column":  63,
+                         "severity":  1,
+                         "ruleId":  "security/detect-object-injection"
+                     },
+                     {
+                         "file":  "backend/src/modules/generation/seeded-template-generator.ts",
+                         "line":  72,
+                         "column":  19,
+                         "severity":  1,
+                         "ruleId":  "security/detect-object-injection"
+                     },
+                     {
+                         "file":  "backend/src/modules/generation/seeded-template-generator.ts",
+                         "line":  73,
+                         "column":  23,
+                         "severity":  1,
+                         "ruleId":  "security/detect-object-injection"
+                     },
+                     {
+                         "file":  "backend/src/modules/generation/seeded-template-generator.ts",
+                         "line":  77,
+                         "column":  24,
+                         "severity":  1,
+                         "ruleId":  "security/detect-object-injection"
+                     },
+                     {
+                         "file":  "backend/src/modules/identification/identify.service.ts",
+                         "line":  44,
+                         "column":  21,
+                         "severity":  1,
+                         "ruleId":  "security/detect-object-injection"
+                     },
+                     {
+                         "file":  "backend/src/modules/identification/tool-assignment.service.ts",
+                         "line":  33,
+                         "column":  19,
+                         "severity":  1,
+                         "ruleId":  "security/detect-object-injection"
+                     },
+                     {
+                         "file":  "backend/src/modules/identification/tool-assignment.service.ts",
+                         "line":  35,
+                         "column":  5,
+                         "severity":  1,
+                         "ruleId":  "security/detect-object-injection"
+                     },
+                     {
+                         "file":  "backend/src/modules/identification/tool-assignment.service.ts",
+                         "line":  40,
+                         "column":  25,
+                         "severity":  1,
+                         "ruleId":  "security/detect-object-injection"
+                     },
+                     {
+                         "file":  "backend/src/modules/identification/tool-assignment.service.ts",
+                         "line":  44,
+                         "column":  24,
+                         "severity":  1,
+                         "ruleId":  "security/detect-object-injection"
+                     },
+                     {
+                         "file":  "backend/src/modules/identification/tool-assignment.service.ts",
+                         "line":  47,
+                         "column":  50,
+                         "severity":  1,
+                         "ruleId":  "security/detect-object-injection"
+                     },
+                     {
+                         "file":  "backend/src/modules/identification/tool-catalogue.test.ts",
+                         "line":  35,
+                         "column":  14,
+                         "severity":  1,
+                         "ruleId":  "security/detect-object-injection"
+                     },
+                     {
+                         "file":  "backend/src/modules/identification/tool-catalogue.test.ts",
+                         "line":  36,
+                         "column":  14,
+                         "severity":  1,
+                         "ruleId":  "security/detect-object-injection"
+                     },
+                     {
+                         "file":  "backend/src/modules/identification/tools/regex-identifier.ts",
+                         "line":  25,
+                         "column":  5,
+                         "severity":  1,
+                         "ruleId":  "security/detect-unsafe-regex"
+                     },
+                     {
+                         "file":  "backend/src/modules/identification/tools/rule-ner-identifier.ts",
+                         "line":  17,
+                         "column":  9,
+                         "severity":  1,
+                         "ruleId":  "security/detect-unsafe-regex"
+                     },
+                     {
+                         "file":  "backend/src/modules/identification/tools/rule-ner-identifier.ts",
+                         "line":  22,
+                         "column":  9,
+                         "severity":  1,
+                         "ruleId":  "security/detect-unsafe-regex"
+                     },
+                     {
+                         "file":  "backend/src/modules/identification/tools/rule-ner-identifier.ts",
+                         "line":  27,
+                         "column":  9,
+                         "severity":  1,
+                         "ruleId":  "security/detect-unsafe-regex"
+                     },
+                     {
+                         "file":  "backend/src/modules/runs/run.routes.test.ts",
+                         "line":  130,
+                         "column":  23,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "backend/src/modules/specifications/specification.repository.ts",
+                         "line":  95,
+                         "column":  7,
+                         "severity":  1,
+                         "ruleId":  "security/detect-object-injection"
+                     },
+                     {
+                         "file":  "backend/src/modules/specifications/specification.repository.ts",
+                         "line":  215,
+                         "column":  31,
+                         "severity":  1,
+                         "ruleId":  "security/detect-object-injection"
+                     },
+                     {
+                         "file":  "backend/src/modules/specifications/specification.repository.ts",
+                         "line":  227,
+                         "column":  51,
+                         "severity":  1,
+                         "ruleId":  "security/detect-object-injection"
+                     },
+                     {
+                         "file":  "frontend/src/config/workspace.test.tsx",
+                         "line":  5,
+                         "column":  3,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "frontend/src/config/workspace.test.tsx",
+                         "line":  12,
+                         "column":  3,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "frontend/src/pages/specifications/specification-page.test.tsx",
+                         "line":  68,
+                         "column":  26,
+                         "severity":  1,
+                         "ruleId":  "security/detect-object-injection"
+                     },
+                     {
+                         "file":  "frontend/src/pages/specifications/specification-page.tsx",
+                         "line":  77,
+                         "column":  19,
+                         "severity":  1,
+                         "ruleId":  "security/detect-object-injection"
+                     },
+                     {
+                         "file":  "frontend/src/pages/specifications/specification-page.tsx",
+                         "line":  133,
+                         "column":  30,
+                         "severity":  1,
+                         "ruleId":  "security/detect-object-injection"
+                     },
+                     {
+                         "file":  "frontend/src/pages/specifications/specification-page.tsx",
+                         "line":  163,
+                         "column":  30,
+                         "severity":  1,
+                         "ruleId":  "security/detect-object-injection"
+                     },
+                     {
+                         "file":  "scripts/contract-check.mjs",
+                         "line":  7,
+                         "column":  18,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/contract-check.mjs",
+                         "line":  29,
+                         "column":  9,
+                         "severity":  1,
+                         "ruleId":  "security/detect-object-injection"
+                     },
+                     {
+                         "file":  "scripts/contract-check.mjs",
+                         "line":  29,
+                         "column":  9,
+                         "severity":  1,
+                         "ruleId":  "security/detect-object-injection"
+                     },
+                     {
+                         "file":  "scripts/contract-check.mjs",
+                         "line":  128,
+                         "column":  8,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/contract-check.mjs",
+                         "line":  135,
+                         "column":  8,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/db-reset.mjs",
+                         "line":  14,
+                         "column":  7,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/db-reset.mjs",
+                         "line":  15,
+                         "column":  5,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/harness-evidence.test.ts",
+                         "line":  23,
+                         "column":  3,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/harness-evidence.test.ts",
+                         "line":  46,
+                         "column":  22,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/harness-evidence.test.ts",
+                         "line":  49,
+                         "column":  7,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/harness-evidence.test.ts",
+                         "line":  52,
+                         "column":  32,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/harness-evidence.test.ts",
+                         "line":  57,
+                         "column":  7,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/harness-evidence.test.ts",
+                         "line":  67,
+                         "column":  7,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/harness-evidence.test.ts",
+                         "line":  71,
+                         "column":  7,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/harness-evidence.test.ts",
+                         "line":  83,
+                         "column":  14,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/harness-evidence.test.ts",
+                         "line":  84,
+                         "column":  14,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/harness-evidence.test.ts",
+                         "line":  86,
+                         "column":  7,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/harness-evidence.test.ts",
+                         "line":  104,
+                         "column":  5,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/harness-evidence.test.ts",
+                         "line":  164,
+                         "column":  18,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/harness-evidence.test.ts",
+                         "line":  170,
+                         "column":  22,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/harness-evidence.test.ts",
+                         "line":  171,
+                         "column":  5,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/harness-evidence.test.ts",
+                         "line":  173,
+                         "column":  5,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/harness-evidence.test.ts",
+                         "line":  180,
+                         "column":  5,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/harness-evidence.test.ts",
+                         "line":  180,
+                         "column":  28,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/harness-evidence.test.ts",
+                         "line":  184,
+                         "column":  5,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/harness-evidence.test.ts",
+                         "line":  185,
+                         "column":  5,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/harness-evidence.ts",
+                         "line":  75,
+                         "column":  13,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/harness-evidence.ts",
+                         "line":  76,
+                         "column":  13,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/harness-evidence.ts",
+                         "line":  95,
+                         "column":  43,
+                         "severity":  1,
+                         "ruleId":  "security/detect-object-injection"
+                     },
+                     {
+                         "file":  "scripts/harness-evidence.ts",
+                         "line":  188,
+                         "column":  5,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/harness-evidence.ts",
+                         "line":  189,
+                         "column":  5,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/harness-evidence.ts",
+                         "line":  229,
+                         "column":  13,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/harness-evidence.ts",
+                         "line":  240,
+                         "column":  11,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/harness-evidence.ts",
+                         "line":  241,
+                         "column":  26,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/harness-evidence.ts",
+                         "line":  331,
+                         "column":  17,
+                         "severity":  1,
+                         "ruleId":  "security/detect-object-injection"
+                     },
+                     {
+                         "file":  "scripts/harness-evidence.ts",
+                         "line":  333,
+                         "column":  5,
+                         "severity":  1,
+                         "ruleId":  "security/detect-object-injection"
+                     },
+                     {
+                         "file":  "scripts/harness-rules.test.ts",
+                         "line":  4,
+                         "column":  24,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/harness-rules.test.ts",
+                         "line":  8,
+                         "column":  23,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/harness-rules.test.ts",
+                         "line":  13,
+                         "column":  3,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/root-scripts.test.ts",
+                         "line":  11,
+                         "column":  3,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/root-scripts.test.ts",
+                         "line":  14,
+                         "column":  3,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/secrets-scan.mjs",
+                         "line":  39,
+                         "column":  10,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/secrets-scan.mjs",
+                         "line":  39,
+                         "column":  31,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     },
+                     {
+                         "file":  "scripts/secrets-scan.mjs",
+                         "line":  42,
+                         "column":  21,
+                         "severity":  1,
+                         "ruleId":  "security/detect-non-literal-fs-filename"
+                     }
+                 ]
+}

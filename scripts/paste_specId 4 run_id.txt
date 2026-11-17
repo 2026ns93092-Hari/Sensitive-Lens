@@ -1,0 +1,1 @@
+.\scripts\start-generation.ps1 -SpecificationId "NEW-LOCKED-SPEC-ID"

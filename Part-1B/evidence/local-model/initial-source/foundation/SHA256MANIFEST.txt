@@ -1,0 +1,12 @@
+5bd959c8ee39f7440648f3d09a16b4b49f8afc684bbdcc7a784a89507bfd2de0  Part-1B\package.json  Part-1B\evidence\local-model\initial-source\foundation\Part-1B\package.json
+f2cc642b528dedfd7835f06fe07f0064a7e7e677a720c3ba3314b67b7dc40776  Part-1B\evals\local-qwen-v1.json  Part-1B\evidence\local-model\initial-source\foundation\Part-1B\evals\local-qwen-v1.json
+84b2dd66e6cef85f1e4dcdd8a35a1021fc52b668eb964a10aaeb7c05483ed6b3  Part-1B\src\local-benchmark.ts  Part-1B\evidence\local-model\initial-source\foundation\Part-1B\src\local-benchmark.ts
+d2f1cb26a96ec288d12c2624b16664c0ddad08e91a3282f8d76b61ba77090113  Part-1B\src\local-benchmark.test.ts  Part-1B\evidence\local-model\initial-source\foundation\Part-1B\src\local-benchmark.test.ts
+486dc63ad433580ac01f834f286e041e86077cfeeff61a7a86e253c5fa6cbc29  backend\src\modules\identification\tool-assignment.service.ts  Part-1B\evidence\local-model\initial-source\foundation\backend\src\modules\identification\tool-assignment.service.ts
+a6c97ddeadc18fb3b9c848645738043e5eabee2d209ca7c6760d08191a326b8b  backend\src\modules\specifications\specification.repository.ts  Part-1B\evidence\local-model\initial-source\foundation\backend\src\modules\specifications\specification.repository.ts
+d98cebcce4019e08ad83800bdcfd7161e56a3d52c9bd687de32d6faf198e1a73  backend\src\modules\specifications\specification.service.ts  Part-1B\evidence\local-model\initial-source\foundation\backend\src\modules\specifications\specification.service.ts
+7266578b588e5dd6ec5e67ec3b7a6fa22a9ef8407f98d87926b413de0ba17b57  backend\src\modules\specifications\specification.routes.ts  Part-1B\evidence\local-model\initial-source\foundation\backend\src\modules\specifications\specification.routes.ts
+e936b31f4641cbf18a6fdfef263a147cbdabb98982b0e0d435707276c1fad7f6  backend\src\modules\specifications\specification-lock.test.ts  Part-1B\evidence\local-model\initial-source\foundation\backend\src\modules\specifications\specification-lock.test.ts
+bd5a9f7ef8ee6df10c01d4057bae8358b62de8d84f63cd4671ef9b226ee2c6cf  backend\src\config\environment.ts  Part-1B\evidence\local-model\initial-source\foundation\backend\src\config\environment.ts
+1ce796e60934749f2c75fcfbc2fdbbaa9d6a232e463cba6d34a2529ecf716d42  backend\src\app.ts  Part-1B\evidence\local-model\initial-source\foundation\backend\src\app.ts
+3ab8a78dad7d6e053c62cdfe4d8eeafd0ee5b0602fedee73da603d3dc654767d  backend\.env.example  Part-1B\evidence\local-model\initial-source\foundation\backend\.env.example

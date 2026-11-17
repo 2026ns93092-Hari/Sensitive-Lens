@@ -1,0 +1,3 @@
+f1f89ad80d0fc041cbef64370de3637e33d77a9298812138e89c64360a19510e  src/local-result.ts
+9583f4c6fd0fa67937bc42a36ed9cb2e3137ba9876b894455888c395e0ff4ac1  .harness/local-evaluation.ts
+7106261147e69a42aa0126352e2ddce1cea45eaa6050486c4cf2b6cae73516a9  .harness/local-evaluation.test.ts
