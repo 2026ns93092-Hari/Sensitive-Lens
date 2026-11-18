@@ -1,0 +1,66 @@
+{
+  "runId": "73df2b26-3bbf-40ab-ab04-8eff2819efa7",
+  "startedAt": "2026-11-18T09:38:13.653Z",
+  "completedAt": "2026-11-18T09:38:28.670Z",
+  "kind": "case",
+  "mode": "local-model",
+  "requestedModel": "qwen2.5:1.5b",
+  "observedModel": "qwen2.5:1.5b",
+  "modelDigest": null,
+  "generationOptions": {
+    "temperature": 0
+  },
+  "timeoutMs": 60000,
+  "benchmarkVersion": "1.0.0",
+  "benchmarkHash": "ed2d5ddec06cb64150de4c3caf09fe244a18c0e6851b917799813971380673cd",
+  "execution": {
+    "specificationId": "f24433f9-2a29-4848-a707-c831d9e47577",
+    "lockedAt": "2026-11-18 09:32:33",
+    "patternId": "HC-025",
+    "toolId": "T09",
+    "applicationPolicy": "Review"
+  },
+  "simulatedBenchmarkPolicy": "Mask",
+  "complete": true,
+  "score": null,
+  "results": [
+    {
+      "caseId": "QWEN-011",
+      "layer1": {
+        "passed": true,
+        "details": []
+      },
+      "layer2": {
+        "passed": false,
+        "details": [
+          "Positive confidence is below 0.85."
+        ]
+      },
+      "layer3": {
+        "passed": false,
+        "details": [
+          "Status differs from the reviewed expectation.",
+          "The reasoning did not satisfy the reviewed concept groups."
+        ]
+      },
+      "output": {
+        "patternId": "HC-025",
+        "confidence": 0,
+        "reasoning": "The synthetic text contains an identified subject linked to clinical detail.",
+        "linkageFound": true,
+        "status": "positive"
+      },
+      "error": null,
+      "humanReviewRequired": true,
+      "handledAsExpected": false,
+      "simulatedBenchmarkPolicy": "Mask",
+      "durationMs": 15010
+    }
+  ],
+  "humanVerdict": "PENDING",
+  "limitations": [
+    "Synthetic benchmark only; not clinical validation.",
+    "Model confidence is not calibrated probability.",
+    "Vocabulary and semantic heuristics can reject harmless wording."
+  ]
+}
