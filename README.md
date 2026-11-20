@@ -32,13 +32,27 @@ npm run secrets:scan
 ```
 
 `npm run check` runs root lint, type-checking and tests. Part 1B's separate
-deterministic tests can be run with:
+deterministic code checks can be run with:
 
 ```powershell
 npm run lint --prefix Part-1B
 npm run typecheck --prefix Part-1B
 npm test --prefix Part-1B
 ```
+
+Part 1B has two distinct evaluation paths, with different evidence status:
+
+- **Synthetic mock calibration (completed):** the seeded 15-case run scored
+  13/15 before calibration and 15/15 afterward. These are deterministic
+  expected-handling results, not Qwen or clinical-accuracy results. See the
+  [initial report](./Part-1B/evidence/initial-generation/eval-results.json),
+  [final report](./Part-1B/evidence/final-generation/eval-results.json) and
+  [mock harness log](./Part-1B/evidence/harness-log.md).
+- **Local Qwen model (not yet evaluated):** Part 1B includes a CLI for
+  `qwen2.5:1.5b` through Ollama, but no scored real-model benchmark run is
+  recorded. The three-reviewer execution-specification lock is still pending;
+  the mock scores must not be presented as Qwen results. See the
+  [local-model harness log](./Part-1B/evidence/local-model/harness-log.md).
 
 The separate Part 1A static-security gate is `npm run sast`. The recorded
 2026-11-17 run **failed** with 107 warnings; see the [SAST report](./harness/evidence/sast-report-20261117024105526-6fcb4d09.json).
