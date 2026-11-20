@@ -1,5 +1,5 @@
 import { randomUUID } from "node:crypto";
-import { resolve } from "node:path";
+import { basename, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { z } from "zod";
 import { saveLocalReport } from "../.harness/local-evidence.js";
@@ -140,7 +140,9 @@ export async function executeLocalCli(
     modelObserved,
     results: run.results,
   });
-  context.print(`Report saved: ${reportPath}`);
+  context.print(
+    `Report saved: Sensitive Lens Demo\\Part-1B\\evidence\\local-model\\reports\\${basename(reportPath)}`,
+  );
   if (selected) {
     const result = run.results[0];
     if (result.output)

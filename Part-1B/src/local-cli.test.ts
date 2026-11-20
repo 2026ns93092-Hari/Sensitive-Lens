@@ -145,6 +145,10 @@ describe("local model CLI", () => {
       expect(fetcher).toHaveBeenCalledOnce();
       expect(output.join("\n")).toContain(valid.reasoning);
       expect(output.join("\n")).toContain("Report saved:");
+      expect(output.join("\n")).toContain(
+        "Report saved: Sensitive Lens Demo\\Part-1B\\evidence\\local-model\\reports\\run-",
+      );
+      expect(output.join("\n")).not.toContain(context.evidenceDirectory);
     } finally {
       database.close();
     }

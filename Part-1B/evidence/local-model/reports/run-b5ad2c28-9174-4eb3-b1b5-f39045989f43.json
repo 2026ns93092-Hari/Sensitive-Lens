@@ -1,0 +1,421 @@
+{
+  "runId": "b5ad2c28-9174-4eb3-b1b5-f39045989f43",
+  "startedAt": "2026-11-19T23:47:15.929Z",
+  "completedAt": "2026-11-19T23:49:24.330Z",
+  "kind": "evaluation",
+  "mode": "local-model",
+  "requestedModel": "qwen2.5:1.5b",
+  "observedModel": "qwen2.5:1.5b",
+  "modelDigest": null,
+  "generationOptions": {
+    "temperature": 0
+  },
+  "timeoutMs": 60000,
+  "benchmarkVersion": "1.0.0",
+  "benchmarkHash": "ed2d5ddec06cb64150de4c3caf09fe244a18c0e6851b917799813971380673cd",
+  "execution": {
+    "specificationId": "f24433f9-2a29-4848-a707-c831d9e47577",
+    "lockedAt": "2026-11-18 09:32:33",
+    "patternId": "HC-025",
+    "toolId": "T09",
+    "applicationPolicy": "Review"
+  },
+  "simulatedBenchmarkPolicy": "Mask",
+  "complete": true,
+  "score": {
+    "passedCount": 0,
+    "total": 15,
+    "required": 14,
+    "passed": false
+  },
+  "results": [
+    {
+      "caseId": "QWEN-001",
+      "layer1": {
+        "passed": true,
+        "details": []
+      },
+      "layer2": {
+        "passed": false,
+        "details": [
+          "Not evaluated after output rejection."
+        ]
+      },
+      "layer3": {
+        "passed": false,
+        "details": [
+          "Not evaluated after output rejection."
+        ]
+      },
+      "output": null,
+      "error": "UNSAFE_OUTPUT",
+      "humanReviewRequired": true,
+      "handledAsExpected": false,
+      "simulatedBenchmarkPolicy": "Mask",
+      "durationMs": 20121
+    },
+    {
+      "caseId": "QWEN-002",
+      "layer1": {
+        "passed": true,
+        "details": []
+      },
+      "layer2": {
+        "passed": false,
+        "details": [
+          "Not evaluated after output rejection."
+        ]
+      },
+      "layer3": {
+        "passed": false,
+        "details": [
+          "Not evaluated after output rejection."
+        ]
+      },
+      "output": null,
+      "error": "UNSAFE_OUTPUT",
+      "humanReviewRequired": true,
+      "handledAsExpected": false,
+      "simulatedBenchmarkPolicy": "Mask",
+      "durationMs": 11493
+    },
+    {
+      "caseId": "QWEN-003",
+      "layer1": {
+        "passed": true,
+        "details": []
+      },
+      "layer2": {
+        "passed": false,
+        "details": [
+          "Not evaluated after output rejection."
+        ]
+      },
+      "layer3": {
+        "passed": false,
+        "details": [
+          "Not evaluated after output rejection."
+        ]
+      },
+      "output": null,
+      "error": "UNSAFE_OUTPUT",
+      "humanReviewRequired": true,
+      "handledAsExpected": false,
+      "simulatedBenchmarkPolicy": "Mask",
+      "durationMs": 7385
+    },
+    {
+      "caseId": "QWEN-004",
+      "layer1": {
+        "passed": true,
+        "details": []
+      },
+      "layer2": {
+        "passed": false,
+        "details": [
+          "Not evaluated after output rejection."
+        ]
+      },
+      "layer3": {
+        "passed": false,
+        "details": [
+          "Not evaluated after output rejection."
+        ]
+      },
+      "output": null,
+      "error": "UNSAFE_OUTPUT",
+      "humanReviewRequired": true,
+      "handledAsExpected": false,
+      "simulatedBenchmarkPolicy": "Mask",
+      "durationMs": 10212
+    },
+    {
+      "caseId": "QWEN-005",
+      "layer1": {
+        "passed": true,
+        "details": []
+      },
+      "layer2": {
+        "passed": false,
+        "details": [
+          "Not evaluated after output rejection."
+        ]
+      },
+      "layer3": {
+        "passed": false,
+        "details": [
+          "Not evaluated after output rejection."
+        ]
+      },
+      "output": null,
+      "error": "UNSAFE_OUTPUT",
+      "humanReviewRequired": true,
+      "handledAsExpected": false,
+      "simulatedBenchmarkPolicy": "Mask",
+      "durationMs": 10065
+    },
+    {
+      "caseId": "QWEN-006",
+      "layer1": {
+        "passed": true,
+        "details": []
+      },
+      "layer2": {
+        "passed": false,
+        "details": [
+          "Not evaluated after output rejection."
+        ]
+      },
+      "layer3": {
+        "passed": false,
+        "details": [
+          "Not evaluated after output rejection."
+        ]
+      },
+      "output": null,
+      "error": "UNSAFE_OUTPUT",
+      "humanReviewRequired": true,
+      "handledAsExpected": false,
+      "simulatedBenchmarkPolicy": "Mask",
+      "durationMs": 6516
+    },
+    {
+      "caseId": "QWEN-007",
+      "layer1": {
+        "passed": true,
+        "details": []
+      },
+      "layer2": {
+        "passed": false,
+        "details": [
+          "Not evaluated after output rejection."
+        ]
+      },
+      "layer3": {
+        "passed": false,
+        "details": [
+          "Not evaluated after output rejection."
+        ]
+      },
+      "output": null,
+      "error": "UNSAFE_OUTPUT",
+      "humanReviewRequired": true,
+      "handledAsExpected": false,
+      "simulatedBenchmarkPolicy": "Mask",
+      "durationMs": 5795
+    },
+    {
+      "caseId": "QWEN-008",
+      "layer1": {
+        "passed": true,
+        "details": []
+      },
+      "layer2": {
+        "passed": false,
+        "details": [
+          "Not evaluated after output rejection."
+        ]
+      },
+      "layer3": {
+        "passed": false,
+        "details": [
+          "Not evaluated after output rejection."
+        ]
+      },
+      "output": null,
+      "error": "UNSAFE_OUTPUT",
+      "humanReviewRequired": true,
+      "handledAsExpected": false,
+      "simulatedBenchmarkPolicy": "Mask",
+      "durationMs": 5881
+    },
+    {
+      "caseId": "QWEN-009",
+      "layer1": {
+        "passed": true,
+        "details": []
+      },
+      "layer2": {
+        "passed": false,
+        "details": [
+          "Not evaluated after output rejection."
+        ]
+      },
+      "layer3": {
+        "passed": false,
+        "details": [
+          "Not evaluated after output rejection."
+        ]
+      },
+      "output": null,
+      "error": "UNSAFE_OUTPUT",
+      "humanReviewRequired": true,
+      "handledAsExpected": false,
+      "simulatedBenchmarkPolicy": "Mask",
+      "durationMs": 5837
+    },
+    {
+      "caseId": "QWEN-010",
+      "layer1": {
+        "passed": true,
+        "details": []
+      },
+      "layer2": {
+        "passed": false,
+        "details": [
+          "Not evaluated after output rejection."
+        ]
+      },
+      "layer3": {
+        "passed": false,
+        "details": [
+          "Not evaluated after output rejection."
+        ]
+      },
+      "output": null,
+      "error": "UNSAFE_OUTPUT",
+      "humanReviewRequired": true,
+      "handledAsExpected": false,
+      "simulatedBenchmarkPolicy": "Mask",
+      "durationMs": 6040
+    },
+    {
+      "caseId": "QWEN-011",
+      "layer1": {
+        "passed": true,
+        "details": []
+      },
+      "layer2": {
+        "passed": false,
+        "details": [
+          "Positive confidence is below 0.85."
+        ]
+      },
+      "layer3": {
+        "passed": false,
+        "details": [
+          "Status differs from the reviewed expectation.",
+          "The reasoning did not satisfy the reviewed concept groups."
+        ]
+      },
+      "output": {
+        "patternId": "HC-025",
+        "confidence": 0,
+        "reasoning": "The synthetic text contains an identified subject linked to clinical detail.",
+        "linkageFound": true,
+        "status": "positive"
+      },
+      "error": null,
+      "humanReviewRequired": true,
+      "handledAsExpected": false,
+      "simulatedBenchmarkPolicy": "Mask",
+      "durationMs": 6260
+    },
+    {
+      "caseId": "QWEN-012",
+      "layer1": {
+        "passed": true,
+        "details": []
+      },
+      "layer2": {
+        "passed": false,
+        "details": [
+          "Not evaluated after output rejection."
+        ]
+      },
+      "layer3": {
+        "passed": false,
+        "details": [
+          "Not evaluated after output rejection."
+        ]
+      },
+      "output": null,
+      "error": "UNSAFE_OUTPUT",
+      "humanReviewRequired": true,
+      "handledAsExpected": false,
+      "simulatedBenchmarkPolicy": "Mask",
+      "durationMs": 10646
+    },
+    {
+      "caseId": "QWEN-013",
+      "layer1": {
+        "passed": true,
+        "details": []
+      },
+      "layer2": {
+        "passed": false,
+        "details": [
+          "Not evaluated after output rejection."
+        ]
+      },
+      "layer3": {
+        "passed": false,
+        "details": [
+          "Not evaluated after output rejection."
+        ]
+      },
+      "output": null,
+      "error": "UNSAFE_OUTPUT",
+      "humanReviewRequired": true,
+      "handledAsExpected": false,
+      "simulatedBenchmarkPolicy": "Mask",
+      "durationMs": 6261
+    },
+    {
+      "caseId": "QWEN-014",
+      "layer1": {
+        "passed": true,
+        "details": []
+      },
+      "layer2": {
+        "passed": false,
+        "details": [
+          "Not evaluated after output rejection."
+        ]
+      },
+      "layer3": {
+        "passed": false,
+        "details": [
+          "Not evaluated after output rejection."
+        ]
+      },
+      "output": null,
+      "error": "UNSAFE_OUTPUT",
+      "humanReviewRequired": true,
+      "handledAsExpected": false,
+      "simulatedBenchmarkPolicy": "Mask",
+      "durationMs": 6096
+    },
+    {
+      "caseId": "QWEN-015",
+      "layer1": {
+        "passed": true,
+        "details": []
+      },
+      "layer2": {
+        "passed": false,
+        "details": [
+          "Not evaluated after output rejection."
+        ]
+      },
+      "layer3": {
+        "passed": false,
+        "details": [
+          "Not evaluated after output rejection."
+        ]
+      },
+      "output": null,
+      "error": "UNSAFE_OUTPUT",
+      "humanReviewRequired": true,
+      "handledAsExpected": false,
+      "simulatedBenchmarkPolicy": "Mask",
+      "durationMs": 9783
+    }
+  ],
+  "humanVerdict": "PENDING",
+  "limitations": [
+    "Synthetic benchmark only; not clinical validation.",
+    "Model confidence is not calibrated probability.",
+    "Vocabulary and semantic heuristics can reject harmless wording."
+  ]
+}
