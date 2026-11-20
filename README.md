@@ -48,10 +48,14 @@ Part 1B has two distinct evaluation paths, with different evidence status:
   [initial report](./Part-1B/evidence/initial-generation/eval-results.json),
   [final report](./Part-1B/evidence/final-generation/eval-results.json) and
   [mock harness log](./Part-1B/evidence/harness-log.md).
-- **Local Qwen model (not yet evaluated):** Part 1B includes a CLI for
-  `qwen2.5:1.5b` through Ollama, but no scored real-model benchmark run is
-  recorded. The three-reviewer execution-specification lock is still pending;
-  the mock scores must not be presented as Qwen results. See the
+- **Local Qwen model:** Before running `demo-qwen`, a separate Part 1B
+  HC-025/T09 execution specification must already be locked after approval by
+  three distinct actual reviewers. The lock process is shown in the Part 1A
+  demo; `demo-qwen` reuses the already locked Part 1B specification and does
+  not repeat the lock steps. It then runs all 15 reviewed synthetic cases
+  against local `qwen2.5:1.5b` through Ollama and saves a unique report. No
+  scored real-model benchmark run is currently recorded; the mock scores must
+  not be presented as Qwen results. See the
   [local-model harness log](./Part-1B/evidence/local-model/harness-log.md).
 
 The separate Part 1A static-security gate is `npm run sast`. The recorded

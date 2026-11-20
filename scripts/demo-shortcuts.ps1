@@ -108,6 +108,8 @@ function Get-DemoQwenReport {
 }
 
 function demo-qwen {
+  Write-Host 'Prerequisite: an HC-025/T09 Part 1B specification must already be locked with three distinct actual reviewer approvals.'
+  Write-Host 'The lock process is shown in demo-1a; demo-qwen reuses the Part 1B lock and does not create or lock a specification.'
   $report = Get-DemoQwenReport
   $reportsDirectory = Join-Path $script:SensitiveLensDemoRoot 'Part-1B\evidence\local-model\reports'
   $existingReports = @{}
@@ -118,7 +120,7 @@ function demo-qwen {
   try {
     $env:AI_ENABLED = 'true'
     $env:PART_1B_QWEN_ENABLED = 'true'
-    Write-Host 'Part 1B - Qwen: running the full live 15-case evaluation against the reviewed synthetic benchmark.'
+    Write-Host 'Part 1B - Qwen: running all 15 reviewed synthetic evaluations against local Qwen using the existing locked specification.'
     & npm.cmd run local --prefix (Join-Path $script:SensitiveLensDemoRoot 'Part-1B') -- eval --spec $report.execution.specificationId 2>&1 |
       Tee-Object -Variable qwenOutput
     $exitCode = $LASTEXITCODE
